@@ -1,0 +1,47 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+
+Space rocket playload and fuel calculator.
+
+2. What real-world problem will your program address or help to solve?
+
+It will help solving rocket launch calculation while making a visual to calculate it in real time.
+
+3. What will you learn from developing this program?
+
+I will learn how to make graphic calculator by using tkinter.
+
+4. What Python modules will your program use?
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+Pytest, math, tkinter
+
+5. List the names of functions you will need?
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+calculate_exhaust_velocity, calculate_delta_v, calculate_required_fuel
+
+6. List the names of the test functions you will write.
+
+test_calculate_exhaust_velocity, test_calculate_delta_v, test_calculate_required_fuel
